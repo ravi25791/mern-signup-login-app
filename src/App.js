@@ -1,23 +1,26 @@
-import logo from './logo.svg';
+import { Route, Routes , Navigate } from 'react-router';
 import './App.css';
+import Login from './pages/Login';
+import SignIn from './pages/SignIn';
+import Home from './pages/Home';
+import { useState } from 'react';
+import RefreshHandler from './RefreshHandler';
 
 function App() {
+  const [isAuthenticate,setIsAuthenticate] = useState(false)
+
+  const PrivateRoute = ({element})=>{
+    return isAuthenticate ? element : <Navigate to='/login'></Navigate>
+  }
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <RefreshHandler setIsAuthenticate={setIsAuthenticate} />
+    <Routes>
+      <Route path='/login' element={<Login />}></Route>
+      <Route path='/signin' element={<SignIn />}></Route>
+      <Route path='/home' element={<PrivateRoute element={<Home />} />}></Route>
+    </Routes>
     </div>
   );
 }

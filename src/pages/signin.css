@@ -1,0 +1,76 @@
+.signin_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.signin_box {
+  background-color: white;
+  width: 30%;
+  margin: auto;
+  width: 20%;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow:
+    1,
+    1,
+    8 rgba(0, 0, 0, 0.5);
+}
+
+form{
+    margin: 25px 0px;
+}
+
+.form_group{
+    display: flex;
+    flex-direction: column;
+}
+
+.form_group label{
+    font-size: 16px;
+    color: rgb(73, 73, 73);
+    font-weight: 500;
+    padding: 5px 0px;
+    margin-bottom: 5px;
+}
+
+.form_group input{
+    outline: none;
+    border-radius: 4px;
+    border: 1px solid rgb(198, 198, 198);
+    padding: 10px;
+    font-size: 16px;
+    color: rgb(113, 113, 113);
+    margin-bottom: 20px;
+}
+
+.form_group button{
+    outline: none;
+    border: none;
+    background-color: darkblue;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 1,1,8 rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.form_group button:hover{
+    background-color: rgb(1, 1, 105);
+}
+
+.link_btn {
+    text-decoration: none;
+    border: none;
+    background-color: purple;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 1,1,8 rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}

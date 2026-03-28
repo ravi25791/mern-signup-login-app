@@ -1,0 +1,8 @@
+{
+    "rewrites":[
+        {
+            "sourec":"/(.*)",
+            "description":"index.html"
+        }
+    ]
+}
